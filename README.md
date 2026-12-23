@@ -14,11 +14,24 @@
 
 I lead **Roema Creatix** with a focus on creating meaningful technology products, AI solutions, mobile applications and web platforms that address real business needs.
 
-<img src="assets/portfolio-showcase.png" alt="Conceptual illustrations representing Zest food delivery, Roema AI and web and digital platforms." width="100%" />
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="assets/zest-official.webp" alt="Zest official logo — Order · Enjoy · Repeat" width="240" />
+<h3>Zest</h3>
+<p>Food delivery application focused on a convenient ordering and delivery experience.</p>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="assets/roema-ai-official.webp" alt="Roema AI official logo" width="240" />
+<h3>Roema AI</h3>
+<p>Artificial intelligence solutions and intelligent digital experiences.</p>
+</td>
+</tr>
+</table>
 
-| Zest | Roema AI | Web & digital |
-| :--- | :--- | :--- |
-| Food delivery application focused on a convenient ordering and delivery experience. | Artificial intelligence solutions and intelligent digital experiences. | Websites, custom web applications, mobile apps and SaaS platforms for businesses. |
+### Web & digital platforms
+
+Websites, custom web applications, mobile apps and SaaS platforms for businesses.
 
 ## My focus as CEO
 
