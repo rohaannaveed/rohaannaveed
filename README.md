@@ -1,45 +1,40 @@
 <div align="center">
 
-# Rohaan Naveed
+<img src="assets/rohaan-naveed-banner.png" alt="Rohaan Naveed — CEO of Roema Creatix. Building digital products for a better-connected world." width="100%" />
 
-**CEO · Roema Creatix | Technology Entrepreneur**
+**Technology Entrepreneur · Product Innovation · AI & Digital Solutions**
 
-### Building digital products for a better-connected world
-
-I lead Roema Creatix with a focus on artificial intelligence, mobile applications, web platforms and practical technology solutions for businesses.
-
-[**Roema Creatix**](https://www.roemacreatix.com) · [**Our GitHub Organization**](https://github.com/Roema-Creatix)
+[**Explore Roema Creatix**](https://www.roemacreatix.com) &nbsp;·&nbsp; [**GitHub Organization**](https://github.com/Roema-Creatix)
 
 </div>
 
 ---
 
-## What we're building
+## Building at Roema Creatix
 
-| Product & initiative | What it's about |
-| :--- | :--- |
-| **Zest** | A food delivery app focused on bringing food ordering and delivery into a convenient digital experience. |
-| **Roema AI** | Artificial intelligence solutions and intelligent digital experiences. |
-| **Web & digital platforms** | Websites, custom web applications and digital experiences built for businesses. |
-| **Mobile & SaaS products** | Practical software products and platforms designed around real-world needs. |
+I lead **Roema Creatix** with a focus on creating meaningful technology products, AI solutions, mobile applications and web platforms that address real business needs.
+
+<img src="assets/portfolio-showcase.png" alt="Conceptual illustrations representing Zest food delivery, Roema AI and web and digital platforms." width="100%" />
+
+| Zest | Roema AI | Web & digital |
+| :--- | :--- | :--- |
+| Food delivery application focused on a convenient ordering and delivery experience. | Artificial intelligence solutions and intelligent digital experiences. | Websites, custom web applications, mobile apps and SaaS platforms for businesses. |
 
 ## My focus as CEO
 
-- **Product vision:** Turning ambitious ideas into meaningful digital products.
-- **Technology innovation:** Exploring AI, automation and modern software platforms.
-- **Business growth:** Bringing strategy, design and technology together.
-- **Digital experiences:** Building useful, intuitive products for people and businesses.
-
-## Beyond the code
-
-Technology is most valuable when it solves a real problem. My goal is to build products that make everyday experiences better and help businesses grow.
+- **Product vision** — Turning ambitious ideas into useful digital products.
+- **AI & innovation** — Exploring intelligent technology and automation.
+- **Digital experiences** — Bringing strategy, technology and design together.
+- **Business growth** — Building products that solve problems and create value.
 
 ---
 
 <div align="center">
 
-**Let's build something meaningful.**
+### Let's build something meaningful.
 
-Explore [Roema Creatix](https://www.roemacreatix.com) and follow my GitHub profile for updates on the products, ideas and technology we're building.
+Follow my journey at the intersection of technology, entrepreneurship and product innovation.
+
+[**Roema Creatix**](https://www.roemacreatix.com) &nbsp;·&nbsp; [**Explore my repositories**](https://github.com/rohaannaveed?tab=repositories)
 
 </div>
