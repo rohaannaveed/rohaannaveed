@@ -1,16 +1,28 @@
-## Hi there 👋
+# Rohaan Naveed
 
-<!--
-**rohaannaveed/rohaannaveed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer · Web applications · SaaS · Business software**
 
-Here are some ideas to get you started:
+I build practical software products at [Roema Creatix](https://www.roemacreatix.com), with a focus on creating reliable, useful applications for real business needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical focus
+
+| Area | Technologies |
+| --- | --- |
+| Backend & APIs | PHP, Node.js |
+| Frontend | JavaScript, HTML, CSS |
+| Databases | MySQL |
+| Development workflow | Git, GitHub |
+
+## What I work on
+
+- Full-stack web applications and business software
+- SaaS products and application integrations
+- Practical interfaces and workflows that solve real problems
+
+## Engineering approach
+
+I value clear documentation, maintainable code, thoughtful user experiences and incremental delivery. This profile highlights my public work; proprietary projects remain private.
+
+---
+
+**Connect:** [Roema Creatix](https://www.roemacreatix.com) · [GitHub organization](https://github.com/Roema-Creatix)
